@@ -18,7 +18,7 @@ A hiring simulation for students. Pick a job, apply, answer HR, do the task, sit
 
 **Good to know**
 
-- Web, backend, IT support and ERP support have the largest question pools and three tasks each. The other eight jobs have fewer questions and one task.
+- Each job has 20 test questions, 10 situations, 4 open technical questions and 3 tasks. Two games in a row never share a test question.
 - Open answers are scored by keywords, not by meaning. A good answer in unusual words can score low.
 - Companies and people in the game are invented.
 - `index.html` is the whole app: no framework, no server. Progress stays in the browser.
@@ -37,7 +37,7 @@ Eine Bewerbungssimulation für Studierende. Stelle aussuchen, bewerben, der Pers
 
 **Gut zu wissen**
 
-- Web, Backend, IT-Support und ERP-Support haben die meisten Fragen und je drei Aufgaben. Die anderen acht Berufe haben weniger Fragen und eine Aufgabe.
+- Jeder Beruf hat 20 Testfragen, 10 Situationen, 4 offene Fachfragen und 3 Aufgaben. In zwei Spielen hintereinander kommt keine Testfrage doppelt vor.
 - Freie Antworten werden nach Schlüsselwörtern bewertet, nicht nach Bedeutung. Eine gute, ungewöhnlich formulierte Antwort kann wenig Punkte bekommen.
 - Firmen und Personen im Spiel sind erfunden.
 - `index.html` ist die ganze App: kein Framework, kein Server. Der Spielstand bleibt im Browser.
@@ -56,7 +56,7 @@ Una simulación de contratación para estudiantes. Elige un puesto, envía tu so
 
 **Conviene saber**
 
-- Web, backend, soporte informático y soporte ERP tienen más preguntas y tres tareas cada uno. Los otros ocho puestos tienen menos preguntas y una tarea.
+- Cada puesto tiene 20 preguntas de prueba, 10 situaciones, 4 preguntas técnicas abiertas y 3 tareas. En dos partidas seguidas no se repite ninguna pregunta de la prueba.
 - Las respuestas abiertas se puntúan por palabras clave, no por significado. Una buena respuesta con palabras poco habituales puede sacar pocos puntos.
 - Las empresas y personas del juego son inventadas.
 - `index.html` es toda la aplicación: sin framework y sin servidor. El progreso se queda en el navegador.
@@ -75,7 +75,7 @@ Una simulación de contratación para estudiantes. Elige un puesto, envía tu so
 
 **Bilmekte fayda var**
 
-- Web, backend, BT destek ve ERP destek en geniş soru havuzuna ve üçer göreve sahip. Diğer sekiz meslekte soru daha az, görev birer tane.
+- Her meslekte 20 test sorusu, 10 durum sorusu, 4 açık uçlu teknik soru ve 3 görev var. Arka arkaya iki oyunda aynı test sorusu gelmez.
 - Yazılı cevaplar anlamına göre değil, anahtar kelimelere göre puanlanıyor. Farklı anlatılmış iyi bir cevap düşük puan alabilir.
 - Oyundaki şirketler ve kişiler hayalidir.
 - `index.html` uygulamanın tamamı: framework yok, sunucu yok. İlerleme tarayıcıda kalır.
